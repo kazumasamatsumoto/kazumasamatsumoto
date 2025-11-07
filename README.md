@@ -32,6 +32,8 @@ const kazumasa = {
 ビジネス実務法務検定2級
 ビジネスマネージャ検定
 AWS SAA、MLA、DEA
+フォークリフト技能講習
+大型特殊免許
 
 ## 🛠️ Technical Stack
 <div align="center">
